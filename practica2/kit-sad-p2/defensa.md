@@ -3,7 +3,7 @@
 - Pruebas que se pusieron en rojo: Da fallo el A4 completo, el A6C y el A8
 - Qué miré para encontrarla (orden y lo que vi): Mire el fichero fw/nftables.conf
 - Qué estaba mal y por qué rompía esas pruebas: Habia una regla DROP entre WAN y DMZ (la calle y la tienda)
-- Cómo lo arreglé: Borrandola
+- Cómo lo arreglé: Borrandola.
 
 ## Paso 2 · El cambio
 - La regla que he puesto o cambiado (cópiala): iifname $VPN oifname $DMZ ip saddr $COMERCIAL ip daddr $TIENDA tcp dport 80 accept comment "Defensa SAD"
