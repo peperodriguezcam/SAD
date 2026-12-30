@@ -1,3 +1,5 @@
 # A1 · Las máquinas que entran en la auditoría: una IP por línea, sin nada más.
 # Solo las que están en el alcance de la autorización (mira hallazgos.md). Ni la tuya ni la puerta de enlace (.1).
 # ✍️ Escribe aquí debajo:
+10.80.1.10
+10.80.1.20

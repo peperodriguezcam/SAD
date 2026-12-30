@@ -2,3 +2,6 @@
 # IP          puerto    servicio  versión
 10.80.1.10    22/tcp    ssh       OpenSSH 10.0p2 Debian 7+deb13u4      (👀 ejemplo resuelto)
 # ✍️ Escribe aquí debajo el resto de puertos abiertos (también los que no salen en un escaneo normal):
+10.80.1.10    80/tcp    http      nginx 1.26.3
+10.80.1.20    22/tcp    ssh       OpenSSH 10.0p2 Debian 7+deb13u4
+10.80.1.20    6390/tcp  redis     Redis key-value store

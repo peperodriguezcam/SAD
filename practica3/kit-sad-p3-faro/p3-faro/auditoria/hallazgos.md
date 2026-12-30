@@ -1,6 +1,6 @@
 # Auditoría de seguridad · Autoescuela Faro
 
-**Auditor/a:** ✍️ tu nombre
+**Auditor/a:** Jose Manuel Rodriguez Camarena
 **Autorización:** firmada por la gerencia de la Autoescuela Faro el 11/1/2027.
 **Alcance:** la red de servidores, solo dos máquinas: la web (10.80.1.10) y el servidor de datos (10.80.1.20).
 Caja gris: se sabe qué máquinas hay, pero no cómo están configuradas. Sin tirar servicios, sin borrar ni cambiar nada.
